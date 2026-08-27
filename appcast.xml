@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <ul><li>What changed in this version.</li></ul>
+        <ul><li>Long document names no longer fail. Contracts and agreements naming two parties produced a name Nymos rejected as too long, and no amount of retrying helped — those files now rename normally.</li><li>Scanned PDFs are read from the page itself when the text stored inside them is unreliable, so names and spellings match what the document actually says.</li><li>A file whose name already fits now says so, instead of reporting a rename that never happened.</li></ul>
       ]]></description>
       <enclosure url="https://nymos.io/nymos.dmg"
         type="application/octet-stream"
