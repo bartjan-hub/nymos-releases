@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <ul><li>What changed in this version.</li></ul>
+        <ul><li>Organize files: sort a whole batch into folders. Point Nymos at a folder and it proposes subfolders for the batch; rename, describe, add or remove them before agreeing. Files are then renamed and filed in one pass — nothing moves until you approve, and History can put everything back in one click. Part of the Nymos plan.</li><li>A compact list view for bigger batches, next to the tile view.</li><li>Show in Finder on every file row.</li><li>The first suggestion after opening the app arrives faster.</li></ul>
       ]]></description>
       <enclosure url="https://nymos.io/nymos.dmg"
         type="application/octet-stream"
