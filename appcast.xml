@@ -6,6 +6,19 @@
     <description>Updates for Nymos.</description>
     <language>en</language>
     <item>
+      <title>1.1.0</title>
+      <pubDate>Fri, 28 Aug 2026 19:16:44 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul><li>What changed in this version.</li></ul>
+      ]]></description>
+      <enclosure url="https://nymos.io/nymos.dmg"
+        type="application/octet-stream"
+        sparkle:edSignature="mpgyGED4n2R893Q6kGb8sOtT6LvqhG4W6+YZmOoZmnlIkEnvBpM4CPzLSWl0SKl8S86kkIrAnm0lqa2TmkxyBw==" length="3719111" />
+    </item>
+    <item>
       <title>1.0.4</title>
       <pubDate>Thu, 27 Aug 2026 23:34:10 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
