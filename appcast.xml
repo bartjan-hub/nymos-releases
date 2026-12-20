@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <ul><li>What changed in this version.</li></ul>
+        <ul><li>Nymos now speaks German and Japanese, alongside English, Dutch and Spanish.</li><li>Reads documents in any language and script: text recognition detects the language itself, and older text encodings are understood.</li><li>Japanese filenames follow Japanese conventions: YYYYMMDD dates, underscores, company forms like (株) and plain yen amounts.</li><li>Correct singular and plural wording in every language.</li><li>A refreshed look with one calm color palette, the Ocean dot on suggested names, and small drawings in empty moments.</li><li>Times, durations and buttons now fit and read naturally in every language.</li></ul>
       ]]></description>
       <enclosure url="https://nymos.io/nymos.dmg"
         type="application/octet-stream"
