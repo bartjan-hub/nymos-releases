@@ -6,6 +6,19 @@
     <description>Updates for Nymos.</description>
     <language>en</language>
     <item>
+      <title>1.2.1</title>
+      <pubDate>Sun, 27 Dec 2026 18:00:36 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul><li>Japanese PDFs saved from Chrome get the right name again. Some of them store their text back to front, so dates and amounts came out reversed. Nymos now notices this and reads the page itself.</li></ul>
+      ]]></description>
+      <enclosure url="https://nymos.io/nymos.dmg"
+        type="application/octet-stream"
+        sparkle:edSignature="zIFe8EijMfmsLAPEVS6pcCVRXCIYjMR/gvCpoYcbnpB1SoR18EGJmP35b3G4PIc/9z0JQ+l4fXWVOLgr5thrDQ==" length="3905735" />
+    </item>
+    <item>
       <title>1.2.0</title>
       <pubDate>Sun, 20 Dec 2026 22:45:51 +0000</pubDate>
       <sparkle:version>27</sparkle:version>
