@@ -6,6 +6,19 @@
     <description>Updates for Nymos.</description>
     <language>en</language>
     <item>
+      <title>1.2.3</title>
+      <pubDate>Mon, 28 Dec 2026 21:19:52 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul><li>Dates are read the way the country writes them: 07/02/2026 is July 2 on a US receipt and 7 February on a Dutch invoice.</li><li>Without a template, the date now always comes first in the name, so a mixed folder sorts itself.</li><li>Photos and screenshots that show no date get the day they were made.</li></ul>
+      ]]></description>
+      <enclosure url="https://nymos.io/nymos.dmg"
+        type="application/octet-stream"
+        sparkle:edSignature="u/Oub1vYyVNLSdA2sWMWUL8OnrMyylaO/XBulJNod9KosVg7rLgETCw3WHBiK9rVodTzhmOrOPxzMA9msdrqBA==" length="3949749" />
+    </item>
+    <item>
       <title>1.2.2</title>
       <pubDate>Mon, 28 Dec 2026 02:29:16 +0000</pubDate>
       <sparkle:version>29</sparkle:version>
