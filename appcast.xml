@@ -6,6 +6,19 @@
     <description>Updates for Nymos.</description>
     <language>en</language>
     <item>
+      <title>1.2.2</title>
+      <pubDate>Mon, 28 Dec 2026 02:29:16 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul><li>Organize files now works with unclear file names. nymos reads the first lines of files called things like scan_0088.pdf before it proposes folders, so you get a proposal that fits instead of an error.</li><li>It keeps to the folders you already have, and no longer mixes up suppliers and clients as easily.</li></ul>
+      ]]></description>
+      <enclosure url="https://nymos.io/nymos.dmg"
+        type="application/octet-stream"
+        sparkle:edSignature="ssG3N/vEXzNJvmufgA7xLEIEiCH3EAyHzW5BqGUDcSG2cI3hyCb1l5SMvT7Ku+5I0RohLjToNN1KN3PKsEgSBw==" length="3938719" />
+    </item>
+    <item>
       <title>1.2.1</title>
       <pubDate>Sun, 27 Dec 2026 18:00:36 +0000</pubDate>
       <sparkle:version>28</sparkle:version>
