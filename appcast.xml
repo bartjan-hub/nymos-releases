@@ -6,6 +6,19 @@
     <description>Updates for Nymos.</description>
     <language>en</language>
     <item>
+      <title>1.3.0</title>
+      <pubDate>Thu, 31 Dec 2026 23:45:58 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul><li>Watch several folders at once, each with its own template.</li><li>nymos recognizes exact copies of a file. They do not count toward your files, and you can move them to the Trash and put them back.</li><li>Without a template, invoices and receipts now say what they are in the name, in the language of the document.</li></ul>
+      ]]></description>
+      <enclosure url="https://nymos.io/nymos.dmg"
+        type="application/octet-stream"
+        sparkle:edSignature="731Xpw6LfrXjcyDhBLH6Jl3YdJgRiiAfozyUAgNGgH9AbMRhCl2J6pqtkTKQPjOIbvvRCi0TEBMF1PfXKqt9AQ==" length="4106140" />
+    </item>
+    <item>
       <title>1.2.3</title>
       <pubDate>Mon, 28 Dec 2026 21:19:52 +0000</pubDate>
       <sparkle:version>30</sparkle:version>
