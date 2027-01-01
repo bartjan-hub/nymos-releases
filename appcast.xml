@@ -6,6 +6,19 @@
     <description>Updates for Nymos.</description>
     <language>en</language>
     <item>
+      <title>1.3.1</title>
+      <pubDate>Fri, 01 Jan 2027 17:49:32 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul><li>Names say more exactly what a document is: a quote, a credit note, a lease, a booking confirmation.</li><li>Receipts keep the word for receipt in their own language.</li><li>nymos checks dates on photos of receipts, so day and month no longer trade places.</li></ul>
+      ]]></description>
+      <enclosure url="https://nymos.io/nymos.dmg"
+        type="application/octet-stream"
+        sparkle:edSignature="0ERqkkf6bhkOWYHIG2zBOxsLILc/E1YKxZVlY1/mabueTs1Cr3RZg8FQO8MJdIKHZtjSzD8Ivx8mF85rVooeAw==" length="4119589" />
+    </item>
+    <item>
       <title>1.3.0</title>
       <pubDate>Thu, 31 Dec 2026 23:45:58 +0000</pubDate>
       <sparkle:version>31</sparkle:version>
